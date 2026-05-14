@@ -1,0 +1,37 @@
+---
+import { storyblokEditable } from '@storyblok/astro';
+import { truthyAttr } from '../lib/storyblok/storyblok-helpers';
+
+const { blok } = Astro.props;
+const label = blok.label ?? '';
+const required = truthyAttr(blok.required);
+const disabled = truthyAttr(blok.disabled);
+const wrap = blok.wrap ?? 'soft';
+---
+
+<div class="storyblok-textarea-wrap" {...storyblokEditable(blok)}>
+  <mdc-textarea
+    id={blok.element_id ?? undefined}
+    name={blok.name ?? undefined}
+    label={label}
+    placeholder={blok.placeholder ?? undefined}
+    wrap={wrap}
+    cols={blok.cols != null ? Number(blok.cols) : undefined}
+    rows={blok.rows != null ? Number(blok.rows) : undefined}
+    required={required || undefined}
+    disabled={disabled || undefined}
+    autocomplete={blok.autocomplete ?? undefined}
+    autocapitalize={blok.autocapitalize ?? undefined}
+  />
+</div>
+
+<script>
+  import '@momentum-design/components/dist/components/textarea/index.js';
+</script>
+
+<style>
+  .storyblok-textarea-wrap {
+    margin: 1rem 0;
+    max-width: 40rem;
+  }
+</style>

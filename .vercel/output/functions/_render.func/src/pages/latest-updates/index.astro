@@ -1,0 +1,118 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { Image } from 'astro:assets';
+import { t, type Lang } from '../../i18n/get';
+import {
+  fetchUpdateStories,
+  storyblokVersion,
+} from '../../lib/storyblok/updates';
+
+const baseUrl = import.meta.env.BASE_URL;
+
+const currentPath = Astro.url.pathname;
+const relativePath = currentPath.startsWith(baseUrl)
+  ? currentPath.slice(baseUrl.length)
+  : currentPath;
+
+const lang: Lang =
+  relativePath.startsWith('es/') || relativePath.startsWith('es') ? 'es' : 'en';
+
+const version = storyblokVersion(Astro);
+
+function getArticleUrl(slug: string): string {
+  const prefix = lang === 'es' ? 'es/latest-updates/' : 'latest-updates/';
+  return baseUrl + prefix + slug;
+}
+
+let stories: Awaited<ReturnType<typeof fetchUpdateStories>> = [];
+try {
+  stories = await fetchUpdateStories(lang, version);
+} catch (err) {
+  console.error('[Storyblok] Failed to load latest updates:', err);
+}
+---
+
+<Layout title={t(lang, 'latestUpdates.pageTitle')}>
+  <section class="section latest-updates-index">
+    <div class="inner-container">
+      <h1>{t(lang, 'latestUpdates.title')}</h1>
+      <p>{t(lang, 'latestUpdates.description')}</p>
+
+      {
+        stories.length === 0 ? (
+          <p class="latest-updates-empty">
+            {import.meta.env.DEV
+              ? 'No Storyblok stories found. Add `STORYBLOK_TOKEN` and create stories under en/latest-updates/ or es/latest-updates/ (see STORYBLOK_SETUP.md in the repo root).'
+              : t(lang, 'latestUpdates.emptyCms')}
+          </p>
+        ) : null
+      }
+
+      <div class="card-list">
+        <ul>
+          {
+            stories.map((story) => {
+              const content = story.content as {
+                title?: string;
+                publish_date?: string;
+                summary?: string;
+                thumbnail?: { filename?: string; alt?: string };
+              };
+              const thumb = content.thumbnail?.filename;
+              const thumbAlt = content.thumbnail?.alt ?? '';
+              return (
+                <li>
+                  {thumb ? (
+                    <Image
+                      class="card-image"
+                      src={thumb}
+                      alt={thumbAlt}
+                      width={800}
+                      height={450}
+                    />
+                  ) : (
+                    <div class="card-image card-image-placeholder" aria-hidden="true" />
+                  )}
+                  <div class="card-list-content">
+                    <div class="card-list-content-title">
+                      <h2>{content.title}</h2>
+                      <p>{content.publish_date}</p>
+                    </div>
+                    <p>{content.summary}</p>
+                    <mdc-buttonlink
+                      class="read-more"
+                      size="40"
+                      href={getArticleUrl(story.slug)}
+                      rel="noopener noreferrer"
+                    >
+                      {t(lang, 'latestUpdates.article.link')}
+                    </mdc-buttonlink>
+                  </div>
+                </li>
+              );
+            })
+          }
+        </ul>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  import '@momentum-design/components/dist/components/buttonlink/index.js';
+</script>
+
+<style>
+  .latest-updates-empty {
+    margin: 1rem 0 2rem;
+    max-width: 40rem;
+    line-height: 1.5;
+  }
+  .card-image-placeholder {
+    min-height: 12rem;
+    background: var(
+      --mds-color-theme-background-secondary-normal,
+      rgba(0, 0, 0, 0.06)
+    );
+  }
+</style>

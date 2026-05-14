@@ -1,0 +1,95 @@
+{
+	"version": 3,
+	"routes": [
+		{
+			"handle": "filesystem"
+		},
+		{
+			"src": "^/_astro/(.*)$",
+			"headers": {
+				"cache-control": "public, max-age=31536000, immutable"
+			},
+			"continue": true
+		},
+		{
+			"src": "^/_server-islands/([^/]+?)/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/_image/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/about/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/api/contact/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/blog/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/contact/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/en/latest-updates/([^/]+?)/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/en/latest-updates/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/es/about/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/es/contact/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/es/latest-updates/([^/]+?)/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/es/latest-updates/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/es/our-work/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/es/resources/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/es/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/latest-updates/([^/]+?)/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/latest-updates/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/our-work/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/resources/?$",
+			"dest": "_render"
+		},
+		{
+			"src": "^/$",
+			"dest": "_render"
+		}
+	]
+}

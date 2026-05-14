@@ -1,0 +1,29 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { t, type Lang } from '../i18n/get';
+import GetInvolvedForm from '../components/shared/Form/GetInvolvedForm.astro';
+// import GetInvolvedFormEmailJS from '../components/shared/Form/GetInvolvedForm2.astro';
+
+const baseUrl = import.meta.env.BASE_URL;
+
+// Detect current language from URL
+const currentPath = Astro.url.pathname;
+
+// Remove baseUrl to get relative path for language detection
+const relativePath = currentPath.startsWith(baseUrl)
+  ? currentPath.slice(baseUrl.length)
+  : currentPath;
+
+const lang: Lang =
+  relativePath.startsWith('es/') || relativePath.startsWith('es') ? 'es' : 'en';
+---
+
+<Layout title={t(lang, 'getInvolved.pageTitle')}>
+  <section class="section contact-index">
+    <div class="inner-container">
+      <h1>{t(lang, 'form.title')}</h1>
+
+      <GetInvolvedForm lang={lang} />
+    </div>
+  </section>
+</Layout>

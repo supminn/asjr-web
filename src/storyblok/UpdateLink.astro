@@ -1,0 +1,29 @@
+---
+import { storyblokEditable } from '@storyblok/astro';
+import { truthyAttr } from '../lib/storyblok/storyblok-helpers';
+
+const { blok } = Astro.props;
+const href = blok.href ?? '#';
+const className = blok.class_name ?? undefined;
+const inline = truthyAttr(blok.inline);
+const size = blok.size ?? 'large';
+const textType = blok.text_type ?? 'body-large-medium';
+---
+
+<mdc-link
+  href={href}
+  class={className}
+  inline={inline || undefined}
+  size={size}
+  rel={blok.rel ?? 'noopener noreferrer'}
+  {...storyblokEditable(blok)}
+>
+  <mdc-text type={textType} tagname="span">
+    {blok.label}
+  </mdc-text>
+</mdc-link>
+
+<script>
+  import '@momentum-design/components/dist/components/link/index.js';
+  import '@momentum-design/components/dist/components/text/index.js';
+</script>

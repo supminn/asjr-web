@@ -1,0 +1,33 @@
+---
+import { storyblokEditable } from '@storyblok/astro';
+
+const { blok } = Astro.props;
+const asset = blok.image;
+const src = asset?.filename ?? '';
+const alt = asset?.alt ?? '';
+---
+
+{
+  src ? (
+    <figure class="storyblok-image-block" {...storyblokEditable(blok)}>
+      <img class="storyblok-image" src={src} alt={alt} loading="lazy" />
+      {blok.caption ? <figcaption>{blok.caption}</figcaption> : null}
+    </figure>
+  ) : null
+}
+
+<style>
+  .storyblok-image {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .storyblok-image-block {
+    margin: 1.5rem 0;
+  }
+  .storyblok-image-block figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    opacity: 0.85;
+  }
+</style>

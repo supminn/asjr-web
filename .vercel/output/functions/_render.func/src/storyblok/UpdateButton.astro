@@ -1,0 +1,26 @@
+---
+import { storyblokEditable } from '@storyblok/astro';
+import { truthyAttr } from '../lib/storyblok/storyblok-helpers';
+
+const { blok } = Astro.props;
+const variant = blok.variant ?? 'primary';
+const buttonType = blok.button_type ?? blok.type ?? 'button';
+const size = blok.size;
+const className = blok.class_name ?? undefined;
+const disabled = truthyAttr(blok.disabled);
+---
+
+<mdc-button
+  variant={variant}
+  type={buttonType}
+  size={size}
+  class={className}
+  disabled={disabled || undefined}
+  {...storyblokEditable(blok)}
+>
+  {blok.label}
+</mdc-button>
+
+<script>
+  import '@momentum-design/components/dist/components/button/index.js';
+</script>

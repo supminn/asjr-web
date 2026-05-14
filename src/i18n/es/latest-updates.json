@@ -2,6 +2,8 @@
   "latestUpdates.pageTitle": "ASJR - Últimas actualizaciones",
   "latestUpdates.title": "Últimas actualizaciones",
   "latestUpdates.description": "Vea nuestras últimas actualizaciones en ASJR.",
+  "latestUpdates.notFound": "No se encontró esta actualización.",
+  "latestUpdates.emptyCms": "Aún no hay actualizaciones publicadas. Vuelva pronto.",
 
   "latestUpdates.article.backButton": "← Volver a últimas actualizaciones",
   "latestUpdates.article.link": "Leer noticia →",

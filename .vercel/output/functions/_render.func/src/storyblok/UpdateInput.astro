@@ -1,0 +1,34 @@
+---
+import { storyblokEditable } from '@storyblok/astro';
+import { truthyAttr } from '../lib/storyblok/storyblok-helpers';
+
+const { blok } = Astro.props;
+const label = blok.label ?? '';
+const inputType = blok.input_type ?? blok.field_type ?? 'text';
+const required = truthyAttr(blok.required);
+const disabled = truthyAttr(blok.disabled);
+---
+
+<div class="storyblok-input-wrap" {...storyblokEditable(blok)}>
+  <mdc-input
+    id={blok.element_id ?? undefined}
+    name={blok.name ?? undefined}
+    type={inputType}
+    label={label}
+    placeholder={blok.placeholder ?? undefined}
+    autocomplete={blok.autocomplete ?? undefined}
+    required={required || undefined}
+    disabled={disabled || undefined}
+  />
+</div>
+
+<script>
+  import '@momentum-design/components/dist/components/input/index.js';
+</script>
+
+<style>
+  .storyblok-input-wrap {
+    margin: 1rem 0;
+    max-width: 32rem;
+  }
+</style>

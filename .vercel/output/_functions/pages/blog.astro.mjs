@@ -1,0 +1,47 @@
+import '../chunks/page-ssr_BEpyoz7i.mjs';
+import { c as createComponent, r as renderComponent, a as renderScript, b as renderTemplate, m as maybeRenderHead } from '../chunks/astro/server_5qf57gCJ.mjs';
+import { $ as $$Layout } from '../chunks/Layout_CPNVjOWr.mjs';
+/* empty css                                */
+export { renderers } from '../renderers.mjs';
+
+const $$Blog = createComponent(($$result, $$props, $$slots) => {
+  return renderTemplate`${renderComponent($$result, "Layout", $$Layout, { "title": "Blog - ASJR", "data-astro-cid-ijnerlr2": true }, { "default": ($$result2) => renderTemplate` ${maybeRenderHead()}<div class="page-container" data-astro-cid-ijnerlr2> <section class="hero" data-astro-cid-ijnerlr2> ${renderComponent($$result2, "mdc-text", "mdc-text", { "type": "heading-xlarge-bold", "tagname": "h1", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`
+Latest News & Updates
+` })} ${renderComponent($$result2, "mdc-text", "mdc-text", { "type": "body-large-regular", "tagname": "p", "class": "hero-subtext", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`
+Stay informed about criminal justice reform developments, our activities, and important community updates.
+` })} </section> <section class="blog-posts" data-astro-cid-ijnerlr2> <div class="post-grid" data-astro-cid-ijnerlr2> <article class="blog-post" data-astro-cid-ijnerlr2> ${renderComponent($$result2, "mdc-card", "mdc-card", { "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate` <div slot="before-body" class="post-meta" data-astro-cid-ijnerlr2> ${renderComponent($$result2, "mdc-text", "mdc-text", { "type": "body-small-regular", "tagname": "time", "class": "post-date", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`October 15, 2024` })} ${renderComponent($$result2, "mdc-text", "mdc-text", { "type": "body-small-regular", "tagname": "span", "class": "post-category", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`Policy Update` })} </div> ${renderComponent($$result2, "mdc-text", "mdc-text", { "slot": "body", "type": "heading-midsize-medium", "tagname": "h2", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`
+Travis County Approves New Bail Reform Measures
+` })} ${renderComponent($$result2, "mdc-text", "mdc-text", { "slot": "after-body", "type": "body-midsize-regular", "tagname": "p", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`
+The Travis County Commissioners Court has approved significant changes to the bail system that will help ensure more equitable treatment for all defendants.
+` })} ${renderComponent($$result2, "mdc-button", "mdc-button", { "slot": "footer-button-primary", "variant": "outlined", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`Read More` })} ` })} </article> <article class="blog-post" data-astro-cid-ijnerlr2> ${renderComponent($$result2, "mdc-card", "mdc-card", { "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate` <div slot="before-body" class="post-meta" data-astro-cid-ijnerlr2> ${renderComponent($$result2, "mdc-text", "mdc-text", { "type": "body-small-regular", "tagname": "time", "class": "post-date", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`October 8, 2024` })} ${renderComponent($$result2, "mdc-text", "mdc-text", { "type": "body-small-regular", "tagname": "span", "class": "post-category", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`Community Event` })} </div> ${renderComponent($$result2, "mdc-text", "mdc-text", { "slot": "body", "type": "heading-midsize-medium", "tagname": "h2", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`
+Know Your Rights Workshop This Saturday
+` })} ${renderComponent($$result2, "mdc-text", "mdc-text", { "slot": "after-body", "type": "body-midsize-regular", "tagname": "p", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`
+Join us for a free community workshop on understanding your constitutional rights during police encounters and court proceedings.
+` })} ${renderComponent($$result2, "mdc-button", "mdc-button", { "slot": "footer-button-primary", "variant": "outlined", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`Learn More` })} ` })} </article> <article class="blog-post" data-astro-cid-ijnerlr2> ${renderComponent($$result2, "mdc-card", "mdc-card", { "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate` <div slot="before-body" class="post-meta" data-astro-cid-ijnerlr2> ${renderComponent($$result2, "mdc-text", "mdc-text", { "type": "body-small-regular", "tagname": "time", "class": "post-date", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`September 28, 2024` })} ${renderComponent($$result2, "mdc-text", "mdc-text", { "type": "body-small-regular", "tagname": "span", "class": "post-category", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`Research` })} </div> ${renderComponent($$result2, "mdc-text", "mdc-text", { "slot": "body", "type": "heading-midsize-medium", "tagname": "h2", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`
+New Study Shows Impact of Court Watching Programs
+` })} ${renderComponent($$result2, "mdc-text", "mdc-text", { "slot": "after-body", "type": "body-midsize-regular", "tagname": "p", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`
+Research demonstrates that community court watching leads to more consistent application of legal standards and improved judicial accountability.
+` })} ${renderComponent($$result2, "mdc-button", "mdc-button", { "slot": "footer-button-primary", "variant": "outlined", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`Read Study` })} ` })} </article> <article class="blog-post" data-astro-cid-ijnerlr2> ${renderComponent($$result2, "mdc-card", "mdc-card", { "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate` <div slot="before-body" class="post-meta" data-astro-cid-ijnerlr2> ${renderComponent($$result2, "mdc-text", "mdc-text", { "type": "body-small-regular", "tagname": "time", "class": "post-date", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`September 15, 2024` })} ${renderComponent($$result2, "mdc-text", "mdc-text", { "type": "body-small-regular", "tagname": "span", "class": "post-category", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`Success Story` })} </div> ${renderComponent($$result2, "mdc-text", "mdc-text", { "slot": "body", "type": "heading-midsize-medium", "tagname": "h2", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`
+Community Member Shares Court Watching Experience
+` })} ${renderComponent($$result2, "mdc-text", "mdc-text", { "slot": "after-body", "type": "body-midsize-regular", "tagname": "p", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`
+Local volunteer describes how participating in our court watching program opened their eyes to the importance of judicial transparency.
+` })} ${renderComponent($$result2, "mdc-button", "mdc-button", { "slot": "footer-button-primary", "variant": "outlined", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`Read Story` })} ` })} </article> </div> <div class="pagination" data-astro-cid-ijnerlr2> ${renderComponent($$result2, "mdc-button", "mdc-button", { "variant": "outlined", "disabled": true, "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`Previous` })} ${renderComponent($$result2, "mdc-text", "mdc-text", { "type": "body-midsize-regular", "tagname": "span", "class": "page-info", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`Page 1 of 5` })} ${renderComponent($$result2, "mdc-button", "mdc-button", { "variant": "outlined", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`Next` })} </div> </section> <aside class="newsletter-signup" data-astro-cid-ijnerlr2> ${renderComponent($$result2, "mdc-text", "mdc-text", { "type": "heading-large-medium", "tagname": "h2", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`
+Stay Updated
+` })} ${renderComponent($$result2, "mdc-text", "mdc-text", { "type": "body-midsize-regular", "tagname": "p", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`
+Subscribe to our newsletter for the latest updates on criminal justice reform and community events.
+` })} <form class="newsletter-form" data-astro-cid-ijnerlr2> ${renderComponent($$result2, "mdc-input", "mdc-input", { "label": "Email address", "type": "email", "required": true, "data-astro-cid-ijnerlr2": true })} ${renderComponent($$result2, "mdc-button", "mdc-button", { "type": "submit", "variant": "primary", "data-astro-cid-ijnerlr2": true }, { "default": () => renderTemplate`Subscribe` })} </form> </aside> </div> ` })}  ${renderScript($$result, "/Users/supriyam/Documents/Github/asjr-web/src/pages/blog.astro?astro&type=script&index=0&lang.ts")}`;
+}, "/Users/supriyam/Documents/Github/asjr-web/src/pages/blog.astro", void 0);
+
+const $$file = "/Users/supriyam/Documents/Github/asjr-web/src/pages/blog.astro";
+const $$url = "/blog";
+
+const _page = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
+  __proto__: null,
+  default: $$Blog,
+  file: $$file,
+  url: $$url
+}, Symbol.toStringTag, { value: 'Module' }));
+
+const page = () => _page;
+
+export { page };

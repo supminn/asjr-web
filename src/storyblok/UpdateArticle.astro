@@ -1,0 +1,63 @@
+---
+import StoryblokComponent from '@storyblok/astro/StoryblokComponent.astro';
+import { storyblokEditable } from '@storyblok/astro';
+import type { Lang } from '../i18n/get';
+import { t } from '../i18n/get';
+
+interface Blok {
+  component: string;
+  title?: string;
+  subtitle?: string;
+  publish_date?: string;
+  body?: unknown[];
+}
+
+export interface Props {
+  blok: Blok;
+  lang: Lang;
+  latestUpdatesUrl: string;
+}
+
+const { blok, lang, latestUpdatesUrl } = Astro.props;
+const body = blok.body ?? [];
+---
+
+<article
+  class="section latest-updates details"
+  {...storyblokEditable(blok)}
+>
+  <div class="inner-container">
+    <div class="breadcrumb">
+      <div class="level">
+        <a href={latestUpdatesUrl}>{t(lang, 'nav.latestUpdates')}</a>
+      </div>
+      <div class="divider">&gt;</div>
+      <div class="level active">{blok.title}</div>
+    </div>
+    <div class="article-header-info">
+      <h1>{blok.title}</h1>
+      <p>
+        {
+          blok.publish_date ? (
+            <time class="article-date">{blok.publish_date}</time>
+          ) : null
+        }
+        {blok.subtitle ? <div>{blok.subtitle}</div> : null}
+      </p>
+    </div>
+
+    {
+      body.map((b: any) => (
+        <StoryblokComponent blok={b} />
+      ))
+    }
+
+    <mdc-buttonlink size="40" href={latestUpdatesUrl} rel="noopener noreferrer">
+      {t(lang, 'latestUpdates.article.backButton')}
+    </mdc-buttonlink>
+  </div>
+</article>
+
+<script>
+  import '@momentum-design/components/dist/components/buttonlink/index.js';
+</script>

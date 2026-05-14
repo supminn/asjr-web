@@ -1,0 +1,121 @@
+---
+import StoryblokComponent from '@storyblok/astro/StoryblokComponent.astro';
+import { storyblokEditable } from '@storyblok/astro';
+import { oneBlok, truthyAttr } from '../lib/storyblok/storyblok-helpers';
+
+const { blok } = Astro.props;
+const variant = blok.variant || undefined;
+const beforeBody = blok.before_body ?? [];
+const cardBody = blok.body ?? [];
+const afterBody = blok.after_body ?? [];
+
+const fp = oneBlok(blok.footer_button_primary);
+const fs = oneBlok(blok.footer_button_secondary);
+const fl = oneBlok(blok.footer_link);
+
+function footerButtonProps(b: { component?: string; label?: string; variant?: string; type?: string; button_type?: string; size?: number | string; disabled?: unknown } | null) {
+  if (!b || b.component !== 'update_button') return null;
+  return {
+    variant: b.variant ?? 'primary',
+    type: b.button_type ?? b.type ?? 'button',
+    size: b.size,
+    disabled: truthyAttr(b.disabled),
+    label: b.label ?? '',
+  };
+}
+
+const fpBtn = footerButtonProps(fp);
+const fsBtn = footerButtonProps(fs);
+
+const flOk =
+  fl && fl.component === 'update_link'
+    ? fl
+    : null;
+---
+
+<mdc-card variant={variant} {...storyblokEditable(blok)}>
+  {
+    beforeBody.length > 0 ? (
+      <div slot="before-body" class="storyblok-card-slot">
+        {beforeBody.map((b: any) => (
+          <StoryblokComponent blok={b} />
+        ))}
+      </div>
+    ) : null
+  }
+  {
+    cardBody.length > 0 ? (
+      <div slot="body" class="storyblok-card-slot">
+        {cardBody.map((b: any) => (
+          <StoryblokComponent blok={b} />
+        ))}
+      </div>
+    ) : null
+  }
+  {
+    afterBody.length > 0 ? (
+      <div slot="after-body" class="storyblok-card-slot">
+        {afterBody.map((b: any) => (
+          <StoryblokComponent blok={b} />
+        ))}
+      </div>
+    ) : null
+  }
+  {
+    fpBtn ? (
+      <mdc-button
+        slot="footer-button-primary"
+        variant={fpBtn.variant}
+        type={fpBtn.type}
+        size={fpBtn.size}
+        disabled={fpBtn.disabled || undefined}
+      >
+        {fpBtn.label}
+      </mdc-button>
+    ) : null
+  }
+  {
+    fsBtn ? (
+      <mdc-button
+        slot="footer-button-secondary"
+        variant={fsBtn.variant}
+        type={fsBtn.type}
+        size={fsBtn.size}
+        disabled={fsBtn.disabled || undefined}
+      >
+        {fsBtn.label}
+      </mdc-button>
+    ) : null
+  }
+  {
+    flOk ? (
+      <mdc-link
+        slot="footer-link"
+        href={flOk.href ?? '#'}
+        class={flOk.class_name ?? undefined}
+        inline={truthyAttr(flOk.inline) || undefined}
+        size={flOk.size ?? 'large'}
+        rel={flOk.rel ?? 'noopener noreferrer'}
+      >
+        <mdc-text type={flOk.text_type ?? 'body-large-medium'} tagname="span">
+          {flOk.label}
+        </mdc-text>
+      </mdc-link>
+    ) : null
+  }
+</mdc-card>
+
+<script>
+  import '@momentum-design/components/dist/components/card/index.js';
+  import '@momentum-design/components/dist/components/button/index.js';
+  import '@momentum-design/components/dist/components/link/index.js';
+  import '@momentum-design/components/dist/components/text/index.js';
+</script>
+
+<style>
+  .storyblok-card-slot {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+</style>

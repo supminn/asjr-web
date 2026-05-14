@@ -1,0 +1,23 @@
+---
+import { storyblokEditable } from '@storyblok/astro';
+
+const { blok } = Astro.props;
+const name = blok.name ?? '';
+const size = blok.size ?? '48';
+const ariaLabel = blok.aria_label ?? undefined;
+---
+
+{
+  name ? (
+    <mdc-icon
+      name={name}
+      size={size}
+      aria-label={ariaLabel}
+      {...storyblokEditable(blok)}
+    />
+  ) : null
+}
+
+<script>
+  import '@momentum-design/components/dist/components/icon/index.js';
+</script>

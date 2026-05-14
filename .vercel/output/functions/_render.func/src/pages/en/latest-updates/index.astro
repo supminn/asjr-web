@@ -1,0 +1,8 @@
+---
+/**
+ * Storyblok (and default Visual Editor) use full_slug `en/latest-updates/...`.
+ * Public English URLs omit the `en` prefix; redirect so preview + deep links work.
+ */
+const baseUrl = import.meta.env.BASE_URL;
+return Astro.redirect(baseUrl + 'latest-updates/');
+---

@@ -2094,6 +2094,63 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@storyblok/astro@npm:^8.1.0":
+  version: 8.1.0
+  resolution: "@storyblok/astro@npm:8.1.0"
+  dependencies:
+    "@storyblok/js": "npm:5.1.0"
+    camelcase: "npm:^8.0.0"
+  peerDependencies:
+    astro: ^3.0.0 || ^4.0.0 || ^5.0.0
+  checksum: 10/93f69449f11a2df966d298767db751f120b5e7c7de0e7f868b07889075a71b4513add9de364e44a993a8b071928ed6820c9d1ba0d9a683b961ea05f14f5c73eb
+  languageName: node
+  linkType: hard
+
+"@storyblok/js@npm:5.1.0":
+  version: 5.1.0
+  resolution: "@storyblok/js@npm:5.1.0"
+  dependencies:
+    "@storyblok/richtext": "npm:4.1.0"
+    storyblok-js-client: "npm:7.3.0"
+  checksum: 10/4bc02ba39128b454d55bb4a4490a5fc106806e627d715c256fb3281e69a98d16ab535b17f009b35d8a020e19d2556af165241341e7aedf209e243feec3b50467
+  languageName: node
+  linkType: hard
+
+"@storyblok/richtext@npm:4.1.0":
+  version: 4.1.0
+  resolution: "@storyblok/richtext@npm:4.1.0"
+  dependencies:
+    "@tiptap/core": "npm:^3.10.2"
+    "@tiptap/extension-blockquote": "npm:^3.10.2"
+    "@tiptap/extension-bold": "npm:^3.10.2"
+    "@tiptap/extension-code": "npm:^3.10.2"
+    "@tiptap/extension-code-block": "npm:^3.10.2"
+    "@tiptap/extension-details": "npm:^3.10.2"
+    "@tiptap/extension-document": "npm:^3.10.2"
+    "@tiptap/extension-emoji": "npm:^3.10.2"
+    "@tiptap/extension-hard-break": "npm:^3.10.2"
+    "@tiptap/extension-heading": "npm:^3.10.2"
+    "@tiptap/extension-highlight": "npm:^3.10.2"
+    "@tiptap/extension-horizontal-rule": "npm:^3.10.2"
+    "@tiptap/extension-image": "npm:^3.10.2"
+    "@tiptap/extension-italic": "npm:^3.10.2"
+    "@tiptap/extension-link": "npm:^3.10.2"
+    "@tiptap/extension-list": "npm:^3.10.2"
+    "@tiptap/extension-paragraph": "npm:^3.10.2"
+    "@tiptap/extension-strike": "npm:^3.10.2"
+    "@tiptap/extension-subscript": "npm:^3.10.2"
+    "@tiptap/extension-superscript": "npm:^3.10.2"
+    "@tiptap/extension-table": "npm:^3.10.2"
+    "@tiptap/extension-text": "npm:^3.10.2"
+    "@tiptap/extension-text-style": "npm:^3.10.2"
+    "@tiptap/extension-underline": "npm:^3.10.2"
+    "@tiptap/html": "npm:^3.10.2"
+    markdown-it: "npm:^14.1.0"
+    storyblok-js-client: "npm:7.3.0"
+  checksum: 10/923478fb65c912fa7b0af2711e0bf99dff7924d51b106becf441f7469eb26e4eb965b3342714ce30bc92a4607c50d90d0365121aac8ecd18984004b13f3d9aa5
+  languageName: node
+  linkType: hard
+
 "@swc/helpers@npm:^0.5.12":
   version: 0.5.17
   resolution: "@swc/helpers@npm:0.5.17"
@@ -2118,6 +2175,250 @@ __metadata:
   version: 3.13.12
   resolution: "@tanstack/virtual-core@npm:3.13.12"
   checksum: 10/5cd2e8689c3f3e911747ef6719f161027f4e9eb0cd572eeaf58452a09c3f23458d2ec0930e328ed5c7955c2fd08b69d71f327f0f7bf25438c98d914779ad4998
+  languageName: node
+  linkType: hard
+
+"@tiptap/core@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/core@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/pm": ^3.20.4
+  checksum: 10/2ccd588336c8345bd8ebe8f026fc31a3a15726331f4592507a7a2d80e3b81d67d15f2df80de93b8aa3ae6bc58c373910c14d98000e6563f3ae77f668dd815d93
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-blockquote@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-blockquote@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/a7c72161b9a98dc717bd76aa4aaabf81568a99c7c46f7bb520a789a437c0e84f46f632b086e93837ee5b7533723b1a4994ec2506ee007104f0b3b293a57f4f4f
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-bold@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-bold@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/61d514d52b410951603fa82b05678c724e8e8011fb680083cff02f299beafe1597d2f44d6f2745027fe2dfa97eda88aa7dfe47d320b679b3b1d95b52d731a2ee
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-code-block@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-code-block@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+    "@tiptap/pm": ^3.20.4
+  checksum: 10/7b54bce045345fce31afc6a135daee14ccc2f35de71fc572390e43091e0df17a0dde9ed6e2020fb4b8f406380f5c13d6eb9c95eda23645e9a2ecac2c4efb4d1c
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-code@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-code@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/c96a30d78bc10291ba6dc01049c58cd6609ea86158d5174b878432dd33cb3f4797105680768da42d803854cf48044cec3e9afa6ccebe3bcdce0323d0217e1382
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-details@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-details@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+    "@tiptap/extension-text-style": ^3.20.4
+    "@tiptap/pm": ^3.20.4
+  checksum: 10/86bc0e81dca8de172819660672a91f13681267ef1489d6d447386c3de6c9df5ea90fb08e9a815e8df4ae7b3bc34d39792283c86f8d88006abbe7c5e8933f15f1
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-document@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-document@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/0f64f594f3b4034d8ac627b6c7106a89ef9e855314917a65c174089a49b1a09be3c90341e4b6006e948b64038b11a6b90420a2940cb871c2de674a9eed570da1
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-emoji@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-emoji@npm:3.20.4"
+  dependencies:
+    emoji-regex: "npm:^10.4.0"
+    emojibase-data: "npm:^15"
+    is-emoji-supported: "npm:^0.0.5"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+    "@tiptap/pm": ^3.20.4
+    "@tiptap/suggestion": ^3.20.4
+  checksum: 10/c8aa659ff339d02b537d91668dd811bde282dec31ce77371a0bf2d459fbf60c0e147e88a8836c465e47f4a97a5a2da29af26b06c43838ba2dd97763df17db230
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-hard-break@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-hard-break@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/cc2825a73a5b705005d0421001314d0f245a268769593bcdfbfe2d6f43fe0de82e11d6338fb88ec138dfa50337f60911ab10c4ff1800694c92178ac6cf18e723
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-heading@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-heading@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/95a5624aef7e9262b50b81bcee09c4370f5e5e75e736a0e7fc71289eae5ad22542922d80d6faea7d706ac4061876a3817c691cdc54fd5aa55e78f9665257e9e4
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-highlight@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-highlight@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/15acbc8dd2095897cda47c29a3ea2b999ebc86739dbf6636e0a34cdec8ca5857978c11b771bb9332a6c9e45c868166e7eddf94c728e444eea1e8b33059a8e556
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-horizontal-rule@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-horizontal-rule@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+    "@tiptap/pm": ^3.20.4
+  checksum: 10/c9160748d12284a3567770de3b6e3cfb853ff7f88968285f3d5b8201562bb19937b77f6e038dcc006ee8fae4d7b4e4b2ea6fb3d10ca26b75cd8a881068a685eb
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-image@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-image@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/4d18d1ee070d3984e540783f2a300bcf9ca119770acdaa07f1ac99405dcad6ae7440b1fcb58a7954f106d4fe7452bda42e6696dd93ed0f9a646cf33cced7fd1a
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-italic@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-italic@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/90e69abe974ea3c20a06ddffefa732b777ec0b7a10485697c254a5ebeb856d06c8f2e17bd01e2a546a26803bb8147cec7035ddfbbdaa1f0e0661b6a2e9f93c8f
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-link@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-link@npm:3.20.4"
+  dependencies:
+    linkifyjs: "npm:^4.3.2"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+    "@tiptap/pm": ^3.20.4
+  checksum: 10/78ff70f85c32b8ae68caaa4655b5485da14ba1b69ac1dc5492054016663200faf586e0bcd529c26cb2c6a9861dcdb12409c634cc82bc7118e714991e2fb07ca7
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-list@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-list@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+    "@tiptap/pm": ^3.20.4
+  checksum: 10/3012ac74d4143af3998a1561363ccfa17178167a20da864e22ab1a743f7c1ae8da95f61b6f954f2f52fc61274e5106e59f29e6253d8acb191579de2541819aa2
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-paragraph@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-paragraph@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/d427ebbc6929f458e13a5e9441dafb5abfeb2cd3bc8aec287db6c22d14a1feb8b555e4ac25e16e53a5fb1d6e489e5142f6446890e3f0d39d28946a12bad98098
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-strike@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-strike@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/7df8bc25c915728766bd224384eb29fe70079ca2dafd576549f8953f8721c6beb8cd170fc64845d3ce52bf8b4211ea7316e70d99414391d1424fa83e77355242
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-subscript@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-subscript@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+    "@tiptap/pm": ^3.20.4
+  checksum: 10/95a2d1dec66ddea3937f4593bb4665a019e15579f18b9fd57046c0887ae600b65368f559141808fb9581dab12b546abd43b5dbaa6e1b33ad7cb847121de3b661
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-superscript@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-superscript@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+    "@tiptap/pm": ^3.20.4
+  checksum: 10/80a456a4a990d108c7b8f3502a367ca6860afd88a68a5265ba5b60cfa2d55c9b5d13544ba9ab774da32629de524f0ef3cacac69b623c3e518928e303b2618347
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-table@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-table@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+    "@tiptap/pm": ^3.20.4
+  checksum: 10/8faf304be27edb513cadb8e4ae5c66a4e29f5711da6db513eaf48662f030cb161fedf6d622e5460b4b71018ecfd6c02ef232eb16abdb2585ec274e260dfa553b
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-text-style@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-text-style@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/dae047ca37d264aa52687e66556741b46f4e0dadd3d438522bdff1c0fa7119baac7ad005754520d0b7d52ab2c735cecc4fbde050d819498d1e492cbc0e287055
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-text@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-text@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/42fa09df33d9230656d72172c04e8e30a03fd39b2bd4a35c1bcc9695dfe3cdfdb831e247edc079109a51ef0d65faa1db88fda8a53eabab74dd7a4ae126d53c8e
+  languageName: node
+  linkType: hard
+
+"@tiptap/extension-underline@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/extension-underline@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+  checksum: 10/c2d31df882cd1ff3e162569654d64f081d416a3f4c1201faa86609ceeab96c71b1069cc4ec8a082c4205d0389a329bd52196f09a8f12c56ded32a6f0ec658e8b
+  languageName: node
+  linkType: hard
+
+"@tiptap/html@npm:^3.10.2":
+  version: 3.20.4
+  resolution: "@tiptap/html@npm:3.20.4"
+  peerDependencies:
+    "@tiptap/core": ^3.20.4
+    "@tiptap/pm": ^3.20.4
+    happy-dom: ^20.0.2
+  checksum: 10/2ca54d847c95b415e854697a454737a4fbdac6601824e0e35fd2157c7bbcffa05b7aefdf1c75153fdbe17e99df9f7744c0399da71bb049739879e2dab8fa5db7
   languageName: node
   linkType: hard
 
@@ -2336,6 +2637,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@vitejs/plugin-basic-ssl@npm:^2.2.0":
+  version: 2.2.0
+  resolution: "@vitejs/plugin-basic-ssl@npm:2.2.0"
+  peerDependencies:
+    vite: ^6.0.0 || ^7.0.0 || ^8.0.0
+  checksum: 10/03708fb1fe5615a94b391bcd5dbb76104020180a83388b303e0148f319fe90161d59b12eb640a47089ca662ac4b643d201c3e4f012984c33b6f08c384214ca40
+  languageName: node
+  linkType: hard
+
 "abbrev@npm:^3.0.0":
   version: 3.0.1
   resolution: "abbrev@npm:3.0.1"
@@ -2475,7 +2785,9 @@ __metadata:
     "@momentum-design/icons": "npm:^0.37.4"
     "@momentum-design/tokens": "npm:^0.8.0"
     "@phosphor-icons/react": "npm:^2.1.10"
+    "@storyblok/astro": "npm:^8.1.0"
     "@types/nodemailer": "npm:^7"
+    "@vitejs/plugin-basic-ssl": "npm:^2.2.0"
     astro: "npm:^5.15.8"
     astro-navbar: "npm:^2.4.0"
     nodemailer: "npm:^7.0.10"
@@ -3019,7 +3331,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"emoji-regex@npm:^10.3.0":
+"emoji-regex@npm:^10.3.0, emoji-regex@npm:^10.4.0":
   version: 10.6.0
   resolution: "emoji-regex@npm:10.6.0"
   checksum: 10/98cc0b0e1daed1ed25afbf69dcb921fee00f712f51aab93aa1547e4e4e8171725cc4f0098aaa645b4f611a19da11ec9f4623eb6ff2b72314b39a8f2ae7c12bf2
@@ -3040,6 +3352,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"emojibase-data@npm:^15":
+  version: 15.3.2
+  resolution: "emojibase-data@npm:15.3.2"
+  peerDependencies:
+    emojibase: "*"
+  checksum: 10/ca300180cfa33235c477ffcc5373fdf5fa479e173250b0d213d0c60e36e43bc826ed2547b49b76d76e80f8fc249f7e7bf85007afb6bc324c357b0a2b8d6730fd
+  languageName: node
+  linkType: hard
+
 "encodeurl@npm:^2.0.0":
   version: 2.0.0
   resolution: "encodeurl@npm:2.0.0"
@@ -3053,6 +3374,13 @@ __metadata:
   dependencies:
     iconv-lite: "npm:^0.6.2"
   checksum: 10/bb98632f8ffa823996e508ce6a58ffcf5856330fde839ae42c9e1f436cc3b5cc651d4aeae72222916545428e54fd0f6aa8862fd8d25bdbcc4589f1e3f3715e7f
+  languageName: node
+  linkType: hard
+
+"entities@npm:^4.4.0":
+  version: 4.5.0
+  resolution: "entities@npm:4.5.0"
+  checksum: 10/ede2a35c9bce1aeccd055a1b445d41c75a14a2bb1cd22e242f20cf04d236cdcd7f9c859eb83f76885327bfae0c25bf03303665ee1ce3d47c5927b98b0e3e3d48
   languageName: node
   linkType: hard
 
@@ -3773,6 +4101,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"is-emoji-supported@npm:^0.0.5":
+  version: 0.0.5
+  resolution: "is-emoji-supported@npm:0.0.5"
+  checksum: 10/98f44f1b96c67a90cc968af780260778ec0b662ec73ce16da15366998f80ce34eea958656506c264dcc98d66df1ef1e66b04d5a8c20e8952dd5332599f6b95b8
+  languageName: node
+  linkType: hard
+
 "is-extglob@npm:^2.1.1":
   version: 2.1.1
   resolution: "is-extglob@npm:2.1.1"
@@ -3910,6 +4245,22 @@ __metadata:
   languageName: node
   linkType: hard
 
+"linkify-it@npm:^5.0.0":
+  version: 5.0.0
+  resolution: "linkify-it@npm:5.0.0"
+  dependencies:
+    uc.micro: "npm:^2.0.0"
+  checksum: 10/ef3b7609dda6ec0c0be8a7b879cea195f0d36387b0011660cd6711bba0ad82137f59b458b7e703ec74f11d88e7c1328e2ad9b855a8500c0ded67461a8c4519e6
+  languageName: node
+  linkType: hard
+
+"linkifyjs@npm:^4.3.2":
+  version: 4.3.2
+  resolution: "linkifyjs@npm:4.3.2"
+  checksum: 10/b03477486658d1e5531bf65ee1fdc0f79423594e689184c67b8a63c75d9f35d1cd0344edd97d5799502cde4f3163d620e2cbd9e72ad718c6a95084177c004386
+  languageName: node
+  linkType: hard
+
 "lit-element@npm:^4.2.0":
   version: 4.2.1
   resolution: "lit-element@npm:4.2.1"
@@ -4005,6 +4356,22 @@ __metadata:
     promise-retry: "npm:^2.0.1"
     ssri: "npm:^13.0.0"
   checksum: 10/78da4fc1df83cb596e2bae25aa0653b8a9c6cbdd6674a104894e03be3acfcd08c70b78f06ef6407fbd6b173f6a60672480d78641e693d05eb71c09c13ee35278
+  languageName: node
+  linkType: hard
+
+"markdown-it@npm:^14.1.0":
+  version: 14.1.1
+  resolution: "markdown-it@npm:14.1.1"
+  dependencies:
+    argparse: "npm:^2.0.1"
+    entities: "npm:^4.4.0"
+    linkify-it: "npm:^5.0.0"
+    mdurl: "npm:^2.0.0"
+    punycode.js: "npm:^2.3.1"
+    uc.micro: "npm:^2.1.0"
+  bin:
+    markdown-it: bin/markdown-it.mjs
+  checksum: 10/088822c8aa9346ba4af6a205f6ee0f4baae55e3314f040dc5c28c897d57d0f979840c71872b3582a6a6e572d8c851c54e323c82f4559011dfa2e96224fc20fc2
   languageName: node
   linkType: hard
 
@@ -4192,6 +4559,13 @@ __metadata:
   version: 2.12.2
   resolution: "mdn-data@npm:2.12.2"
   checksum: 10/854e41715a9358e69f9a530117cd6ca7e71d06176469de8d70b1e629753b6827f5bd730995c16ad3750f3c9bad92230f8e4e178de2b34926b05f5205d27d76af
+  languageName: node
+  linkType: hard
+
+"mdurl@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "mdurl@npm:2.0.0"
+  checksum: 10/1720349d4a53e401aa993241368e35c0ad13d816ad0b28388928c58ca9faa0cf755fa45f18ccbf64f4ce54a845a50ddce5c84e4016897b513096a68dac4b0158
   languageName: node
   linkType: hard
 
@@ -5074,6 +5448,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"punycode.js@npm:^2.3.1":
+  version: 2.3.1
+  resolution: "punycode.js@npm:2.3.1"
+  checksum: 10/f0e946d1edf063f9e3d30a32ca86d8ff90ed13ca40dad9c75d37510a04473340cfc98db23a905cc1e517b1e9deb0f6021dce6f422ace235c60d3c9ac47c5a16a
+  languageName: node
+  linkType: hard
+
 "punycode@npm:^2.1.0":
   version: 2.3.1
   resolution: "punycode@npm:2.3.1"
@@ -5677,6 +6058,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"storyblok-js-client@npm:7.3.0":
+  version: 7.3.0
+  resolution: "storyblok-js-client@npm:7.3.0"
+  checksum: 10/edeacb462d1e77564c14a7c1d85d311c8ed406932b48af9668a26b6b8f9d3b4cef86d2ca73f937650ed4105600bb6c623c8490cedcbb4c687402a136c8c03de6
+  languageName: node
+  linkType: hard
+
 "string-width-cjs@npm:string-width@^4.2.0, string-width@npm:^4.1.0":
   version: 4.2.3
   resolution: "string-width@npm:4.2.3"
@@ -5844,6 +6232,13 @@ __metadata:
   version: 4.41.0
   resolution: "type-fest@npm:4.41.0"
   checksum: 10/617ace794ac0893c2986912d28b3065ad1afb484cad59297835a0807dc63286c39e8675d65f7de08fafa339afcb8fe06a36e9a188b9857756ae1e92ee8bda212
+  languageName: node
+  linkType: hard
+
+"uc.micro@npm:^2.0.0, uc.micro@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "uc.micro@npm:2.1.0"
+  checksum: 10/37197358242eb9afe367502d4638ac8c5838b78792ab218eafe48287b0ed28aaca268ec0392cc5729f6c90266744de32c06ae938549aee041fc93b0f9672d6b2
   languageName: node
   linkType: hard
 

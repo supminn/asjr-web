@@ -1,0 +1,21 @@
+---
+import { storyblokEditable } from '@storyblok/astro';
+
+const { blok } = Astro.props;
+const type = blok.type ?? 'body-midsize-medium';
+const tagname = blok.tagname ?? 'p';
+const className = blok.class_name ?? undefined;
+---
+
+<mdc-text
+  type={type}
+  tagname={tagname}
+  class={className}
+  {...storyblokEditable(blok)}
+>
+  {blok.text}
+</mdc-text>
+
+<script>
+  import '@momentum-design/components/dist/components/text/index.js';
+</script>

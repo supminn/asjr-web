@@ -1,0 +1,35 @@
+---
+import { storyblokEditable } from '@storyblok/astro';
+import { truthyAttr } from '../lib/storyblok/storyblok-helpers';
+
+const { blok } = Astro.props;
+const name = blok.name ?? 'toggle';
+const label = blok.label ?? '';
+const checked = truthyAttr(blok.checked);
+const size = blok.size ?? 'compact';
+const disabled = truthyAttr(blok.disabled);
+const value = blok.value ?? undefined;
+const ariaLabel = blok.aria_label ?? undefined;
+---
+
+<p class="storyblok-toggle-wrap" {...storyblokEditable(blok)}>
+  <mdc-toggle
+    name={name}
+    label={label}
+    value={value}
+    checked={checked || undefined}
+    size={size}
+    disabled={disabled || undefined}
+    aria-label={ariaLabel}
+  />
+</p>
+
+<script>
+  import '@momentum-design/components/dist/components/toggle/index.js';
+</script>
+
+<style>
+  .storyblok-toggle-wrap {
+    margin: 1rem 0;
+  }
+</style>

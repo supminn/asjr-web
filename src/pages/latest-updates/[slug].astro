@@ -1,0 +1,51 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import StoryblokComponent from '@storyblok/astro/StoryblokComponent.astro';
+import { t, type Lang } from '../../i18n/get';
+import { fetchUpdateStoryBySlug } from '../../lib/storyblok/updates';
+
+const baseUrl = import.meta.env.BASE_URL;
+const slug = Astro.params.slug;
+
+if (!slug) {
+  return Astro.redirect(baseUrl + 'latest-updates/');
+}
+
+const lang: Lang = 'en';
+const latestUpdatesUrl = baseUrl + 'latest-updates/';
+
+const story = await fetchUpdateStoryBySlug(Astro, lang, slug);
+
+if (!story || story.content?.component !== 'update_article') {
+  Astro.response.status = 404;
+}
+---
+
+<Layout
+  title={story?.content?.title
+    ? String(story.content.title)
+    : t(lang, 'latestUpdates.pageTitle')}
+>
+  {
+    story && story.content?.component === 'update_article' ? (
+      <StoryblokComponent
+        blok={story.content}
+        lang={lang}
+        latestUpdatesUrl={latestUpdatesUrl}
+      />
+    ) : (
+      <section class="section latest-updates details">
+        <div class="inner-container">
+          <p>{t(lang, 'latestUpdates.notFound')}</p>
+          <mdc-buttonlink size="40" href={latestUpdatesUrl} rel="noopener noreferrer">
+            {t(lang, 'latestUpdates.article.backButton')}
+          </mdc-buttonlink>
+        </div>
+      </section>
+    )
+  }
+</Layout>
+
+<script>
+  import '@momentum-design/components/dist/components/buttonlink/index.js';
+</script>

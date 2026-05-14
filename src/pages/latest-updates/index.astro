@@ -1,20 +1,15 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-
-//Images
 import { Image } from 'astro:assets';
-import KindnessRally from '../../assets/images/latest-updates/article20251112/kindness-rally.png';
-import CoreMembers from '../../assets/images/latest-updates/article20251022/coreteam.png';
-import CourtRoom from '../../assets/images/latest-updates/article20251017/courtroom.png';
-
 import { t, type Lang } from '../../i18n/get';
+import {
+  fetchUpdateStories,
+  storyblokVersion,
+} from '../../lib/storyblok/updates';
 
 const baseUrl = import.meta.env.BASE_URL;
 
-// Detect current language from URL
 const currentPath = Astro.url.pathname;
-
-// Remove baseUrl to get relative path for language detection
 const relativePath = currentPath.startsWith(baseUrl)
   ? currentPath.slice(baseUrl.length)
   : currentPath;
@@ -22,59 +17,80 @@ const relativePath = currentPath.startsWith(baseUrl)
 const lang: Lang =
   relativePath.startsWith('es/') || relativePath.startsWith('es') ? 'es' : 'en';
 
-const articleBaseUrl = baseUrl + lang + relativePath;
+const version = storyblokVersion(Astro);
 
-function getArticleUrl(articleName: string): string {
-  return baseUrl + relativePath + '/' + articleName;
+function getArticleUrl(slug: string): string {
+  const prefix = lang === 'es' ? 'es/latest-updates/' : 'latest-updates/';
+  return baseUrl + prefix + slug;
 }
 
-const articles = ['20251112', '20251022', '20251017'] as const;
-const images: Record<string, any> = {
-  '20251112': KindnessRally,
-  '20251022': CoreMembers,
-  '20251017': CourtRoom,
-};
+let stories: Awaited<ReturnType<typeof fetchUpdateStories>> = [];
+try {
+  stories = await fetchUpdateStories(lang, version);
+} catch (err) {
+  console.error('[Storyblok] Failed to load latest updates:', err);
+}
 ---
 
 <Layout title={t(lang, 'latestUpdates.pageTitle')}>
   <section class="section latest-updates-index">
     <div class="inner-container">
       <h1>{t(lang, 'latestUpdates.title')}</h1>
-      <p>
-        {t(lang, 'latestUpdates.description')}
-      </p>
+      <p>{t(lang, 'latestUpdates.description')}</p>
 
-      <!-- Card List -->
+      {
+        stories.length === 0 ? (
+          <p class="latest-updates-empty">
+            {import.meta.env.DEV
+              ? 'No Storyblok stories found. Add `STORYBLOK_TOKEN` and create stories under en/latest-updates/ or es/latest-updates/ (see STORYBLOK_SETUP.md in the repo root).'
+              : t(lang, 'latestUpdates.emptyCms')}
+          </p>
+        ) : null
+      }
+
       <div class="card-list">
         <ul>
           {
-            articles.map((article) => (
-              <li>
-                <Image
-                  class="card-image"
-                  src={images[article]}
-                  alt={t(
-                    lang,
-                    `latestUpdates.article${article}.thumbnailImageAlt`
+            stories.map((story) => {
+              const content = story.content as {
+                title?: string;
+                publish_date?: string;
+                summary?: string;
+                thumbnail?: { filename?: string; alt?: string };
+              };
+              const thumb = content.thumbnail?.filename;
+              const thumbAlt = content.thumbnail?.alt ?? '';
+              return (
+                <li>
+                  {thumb ? (
+                    <Image
+                      class="card-image"
+                      src={thumb}
+                      alt={thumbAlt}
+                      width={800}
+                      height={450}
+                    />
+                  ) : (
+                    <div class="card-image card-image-placeholder" aria-hidden="true" />
                   )}
-                />
-                <div class="card-list-content">
-                  <div class="card-list-content-title">
-                    <h2>{t(lang, `latestUpdates.article${article}.title`)}</h2>
-                    <p>{t(lang, `latestUpdates.article${article}.date`)}</p>
+                  <div class="card-list-content">
+                    <div class="card-list-content-title">
+                      <h2>{content.title}</h2>
+                      <p>{content.publish_date}</p>
+                    </div>
+                    <p>{content.summary}</p>
+                    <mdc-buttonlink
+                      class="read-more"
+                      size="40"
+                      href={getArticleUrl(story.slug)}
+                      rel="noopener noreferrer"
+                    >
+                      {t(lang, 'latestUpdates.article.link')}
+                    </mdc-buttonlink>
                   </div>
-                  <p>{t(lang, `latestUpdates.article${article}.summary`)}</p>
-                  <mdc-buttonlink
-                    class="read-more"
-                    size="40"
-                    href={getArticleUrl(`${article}`)}
-                    rel="noopener noreferrer"
-                  >
-                    {t(lang, 'latestUpdates.article.link')}
-                  </mdc-buttonlink>
-                </div>
-              </li>
-            ))
+                </li>
+              );
+            })
           }
         </ul>
       </div>
@@ -85,3 +101,18 @@ const images: Record<string, any> = {
 <script>
   import '@momentum-design/components/dist/components/buttonlink/index.js';
 </script>
+
+<style>
+  .latest-updates-empty {
+    margin: 1rem 0 2rem;
+    max-width: 40rem;
+    line-height: 1.5;
+  }
+  .card-image-placeholder {
+    min-height: 12rem;
+    background: var(
+      --mds-color-theme-background-secondary-normal,
+      rgba(0, 0, 0, 0.06)
+    );
+  }
+</style>

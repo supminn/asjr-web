@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "astro dev",
+    "dev:storyblok": "STORYBLOK_LOCAL_HTTPS=1 astro dev",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro"
@@ -16,6 +17,7 @@
     "@momentum-design/icons": "^0.37.4",
     "@momentum-design/tokens": "^0.8.0",
     "@phosphor-icons/react": "^2.1.10",
+    "@storyblok/astro": "^8.1.0",
     "astro": "^5.15.8",
     "astro-navbar": "^2.4.0",
     "nodemailer": "^7.0.10",
@@ -24,6 +26,7 @@
   "packageManager": "yarn@4.10.3",
   "devDependencies": {
     "@types/nodemailer": "^7",
+    "@vitejs/plugin-basic-ssl": "^2.2.0",
     "rollup-plugin-copy": "^3.5.0"
   }
 }

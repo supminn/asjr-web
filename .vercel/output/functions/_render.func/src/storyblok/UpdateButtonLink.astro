@@ -1,0 +1,35 @@
+---
+import { storyblokEditable } from '@storyblok/astro';
+import { truthyAttr } from '../lib/storyblok/storyblok-helpers';
+
+const { blok } = Astro.props;
+const href = blok.href ?? '#';
+const label = blok.label ?? '';
+const size = blok.size ?? 40;
+const variant = blok.variant ?? undefined;
+const className = blok.class_name ?? undefined;
+const softDisabled = truthyAttr(blok.soft_disabled);
+---
+
+<p class="storyblok-button-row" {...storyblokEditable(blok)}>
+  <mdc-buttonlink
+    size={size}
+    variant={variant}
+    class={className}
+    href={href}
+    rel={blok.rel ?? 'noopener noreferrer'}
+    soft-disabled={softDisabled || undefined}
+  >
+    {label}
+  </mdc-buttonlink>
+</p>
+
+<script>
+  import '@momentum-design/components/dist/components/buttonlink/index.js';
+</script>
+
+<style>
+  .storyblok-button-row {
+    margin: 1.5rem 0 0;
+  }
+</style>
