@@ -8,12 +8,26 @@
 
 This code repository builds an accessible website for ASJR using **Astro** and **Momentum Design System**. This is part of AIR Hackathon 2025.
 
+## 🎉 **NEW: Storyblok CMS Integration**
+
+This project now includes full Storyblok CMS integration! Content editors can manage latest updates through a drag-and-drop interface.
+
+**👉 [START HERE](START_HERE.md) for Storyblok setup and overview**
+
 ## ✨ Features
 
 - 🧩 **Web Components** - Modern, reusable components built with LitElement
 - 🎯 **Accessibility First** - WCAG-compliant components with proper ARIA support
 - 📱 **Responsive Design** - Mobile-first approach with flexible layouts
 - ⚡ **Performance Optimized** - Static site generation with Astro
+- 📝 **Storyblok CMS** - Easy content management with drag-and-drop interface
+
+## 📚 Documentation
+
+- **[Storyblok Setup Guide](STORYBLOK_SETUP.md)** - Complete technical setup and integration details
+- **[Content Editor Guide](CONTENT_EDITOR_GUIDE.md)** - Quick start guide for adding blog posts and updates
+- **[Email Setup](EMAIL_SETUP.md)** - Email configuration instructions
+- **[Vercel Deployment](VERCEL_DEPLOYMENT.md)** - Deployment guide
 
 ## 🚀 Quick Start
 

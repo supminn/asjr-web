@@ -17,11 +17,16 @@
     "@momentum-design/icons": "^0.37.4",
     "@momentum-design/tokens": "^0.8.0",
     "@phosphor-icons/react": "^2.1.10",
+<<<<<<< Updated upstream
     "@storyblok/astro": "^8.1.0",
+=======
+    "@storyblok/astro": "^7.3.7",
+>>>>>>> Stashed changes
     "astro": "^5.15.8",
     "astro-navbar": "^2.4.0",
     "nodemailer": "^7.0.10",
-    "phosphor-astro": "^2.1.0"
+    "phosphor-astro": "^2.1.0",
+    "vite-plugin-svelte": "^3.0.1"
   },
   "packageManager": "yarn@4.10.3",
   "devDependencies": {

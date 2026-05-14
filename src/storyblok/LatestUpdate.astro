@@ -1,0 +1,166 @@
+---
+import { storyblokEditable } from '@storyblok/astro';
+
+interface Props {
+  blok: {
+    title: string;
+    subtitle?: string;
+    date: string;
+    summary: string;
+    body?: any;
+    thumbnailImage?: {
+      filename: string;
+      alt: string;
+    };
+    image?: {
+      filename: string;
+      alt: string;
+    };
+    _uid: string;
+  };
+}
+
+const { blok } = Astro.props;
+---
+
+<div {...storyblokEditable(blok)}>
+  <article class="latest-update-content">
+    {
+      (blok.image || blok.thumbnailImage) && (
+        <div class="update-header-image">
+          <img
+            src={blok.image?.filename || blok.thumbnailImage?.filename}
+            alt={blok.image?.alt || blok.thumbnailImage?.alt || blok.title}
+          />
+        </div>
+      )
+    }
+
+    <div class="update-header">
+      <mdc-text type="heading-xlarge-bold" tagname="h1">
+        {blok.title}
+      </mdc-text>
+
+      <div class="update-meta">
+        <mdc-text type="body-small-regular" tagname="time" class="update-date">
+          {blok.date}
+        </mdc-text>
+        {
+          blok.subtitle && (
+            <mdc-text
+              type="body-midsize-regular"
+              tagname="div"
+              class="subtitle"
+            >
+              {blok.subtitle}
+            </mdc-text>
+          )
+        }
+      </div>
+    </div>
+
+    <div class="update-summary">
+      <mdc-text type="body-large-regular" tagname="p">
+        {blok.summary}
+      </mdc-text>
+    </div>
+
+    {blok.body && <div class="update-body" set:html={blok.body} />}
+  </article>
+</div>
+
+<style>
+  .latest-update-content {
+    max-width: 48rem;
+    margin: 0 auto;
+  }
+
+  .update-header-image {
+    width: 100%;
+    margin-bottom: 2rem;
+    border-radius: 0.5rem;
+    overflow: hidden;
+  }
+
+  .update-header-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .update-meta {
+    margin-top: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--mds-color-neutral-200);
+  }
+
+  .update-date {
+    color: var(--mds-color-neutral-600);
+  }
+
+  .subtitle {
+    margin-top: 0.5rem;
+    color: var(--mds-color-neutral-700);
+    font-weight: 500;
+  }
+
+  .update-summary {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background-color: var(--mds-color-blue-50);
+    border-radius: 0.5rem;
+  }
+
+  .update-body {
+    line-height: 1.75;
+    color: var(--mds-color-neutral-800);
+  }
+
+  .update-body :global(h2) {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+
+  .update-body :global(h3) {
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+
+  .update-body :global(p) {
+    margin-bottom: 1rem;
+  }
+
+  .update-body :global(ul),
+  .update-body :global(ol) {
+    margin-bottom: 1rem;
+    padding-left: 2rem;
+  }
+
+  .update-body :global(li) {
+    margin-bottom: 0.5rem;
+  }
+
+  .update-body :global(a) {
+    color: var(--mds-color-blue-600);
+    text-decoration: underline;
+  }
+
+  .update-body :global(a:hover) {
+    color: var(--mds-color-blue-800);
+  }
+
+  .update-body :global(img) {
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    margin: 1.5rem 0;
+  }
+</style>
+
+<script>
+  import '@momentum-design/components/dist/components/text/index.js';
+</script>

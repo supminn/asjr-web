@@ -2094,6 +2094,7 @@ __metadata:
   languageName: node
   linkType: hard
 
+<<<<<<< Updated upstream
 "@storyblok/astro@npm:^8.1.0":
   version: 8.1.0
   resolution: "@storyblok/astro@npm:8.1.0"
@@ -2148,6 +2149,38 @@ __metadata:
     markdown-it: "npm:^14.1.0"
     storyblok-js-client: "npm:7.3.0"
   checksum: 10/923478fb65c912fa7b0af2711e0bf99dff7924d51b106becf441f7469eb26e4eb965b3342714ce30bc92a4607c50d90d0365121aac8ecd18984004b13f3d9aa5
+=======
+"@storyblok/astro@npm:^7.3.7":
+  version: 7.3.7
+  resolution: "@storyblok/astro@npm:7.3.7"
+  dependencies:
+    "@storyblok/js": "npm:4.4.3"
+    camelcase: "npm:^8.0.0"
+  peerDependencies:
+    astro: ^3.0.0 || ^4.0.0 || ^5.0.0
+  checksum: 10/0d7263068241d2adc8b37b57e850cbda99e0393461815d0112fa34d3bb92e4c6a71f2b8e3de084f56079f805f196f129fb209d61f60520ebe132cdc38e946e16
+  languageName: node
+  linkType: hard
+
+"@storyblok/js@npm:4.4.3":
+  version: 4.4.3
+  resolution: "@storyblok/js@npm:4.4.3"
+  dependencies:
+    "@storyblok/richtext": "npm:3.8.2"
+    storyblok-js-client: "npm:7.2.1"
+  checksum: 10/f6be7b2c3f9c05240abf11d238a49bdae0c555d96562c24d714245f49901a608fee2ec14c6da43a4690d430b26cfdc72481c9deb4ca278ff27c42ee160059f2c
+  languageName: node
+  linkType: hard
+
+"@storyblok/richtext@npm:3.8.2":
+  version: 3.8.2
+  resolution: "@storyblok/richtext@npm:3.8.2"
+  dependencies:
+    markdown-it: "npm:^14.1.0"
+    markdown-it-github: "npm:^0.5.0"
+    node-html-parser: "npm:^7.0.1"
+  checksum: 10/12bf68de83673f42635297339c8f34bda83918f66253659ce7e73d8815ed88d12788f7800ba54a9596bd44bbc51509309620f8dca412d0f5dd452464a33175eb
+>>>>>>> Stashed changes
   languageName: node
   linkType: hard
 
@@ -2785,7 +2818,11 @@ __metadata:
     "@momentum-design/icons": "npm:^0.37.4"
     "@momentum-design/tokens": "npm:^0.8.0"
     "@phosphor-icons/react": "npm:^2.1.10"
+<<<<<<< Updated upstream
     "@storyblok/astro": "npm:^8.1.0"
+=======
+    "@storyblok/astro": "npm:^7.3.7"
+>>>>>>> Stashed changes
     "@types/nodemailer": "npm:^7"
     "@vitejs/plugin-basic-ssl": "npm:^2.2.0"
     astro: "npm:^5.15.8"
@@ -2793,6 +2830,7 @@ __metadata:
     nodemailer: "npm:^7.0.10"
     phosphor-astro: "npm:^2.1.0"
     rollup-plugin-copy: "npm:^3.5.0"
+    vite-plugin-svelte: "npm:^3.0.1"
   languageName: unknown
   linkType: soft
 
@@ -2927,6 +2965,13 @@ __metadata:
   dependencies:
     file-uri-to-path: "npm:1.0.0"
   checksum: 10/593d5ae975ffba15fbbb4788fe5abd1e125afbab849ab967ab43691d27d6483751805d98cb92f7ac24a2439a8a8678cd0131c535d5d63de84e383b0ce2786133
+  languageName: node
+  linkType: hard
+
+"boolbase@npm:^1.0.0":
+  version: 1.0.0
+  resolution: "boolbase@npm:1.0.0"
+  checksum: 10/3e25c80ef626c3a3487c73dbfc70ac322ec830666c9ad915d11b701142fab25ec1e63eff2c450c74347acfd2de854ccde865cd79ef4db1683f7c7b046ea43bb0
   languageName: node
   linkType: hard
 
@@ -3180,6 +3225,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"css-select@npm:^5.1.0":
+  version: 5.2.2
+  resolution: "css-select@npm:5.2.2"
+  dependencies:
+    boolbase: "npm:^1.0.0"
+    css-what: "npm:^6.1.0"
+    domhandler: "npm:^5.0.2"
+    domutils: "npm:^3.0.1"
+    nth-check: "npm:^2.0.1"
+  checksum: 10/ebb6a88446433312d1a16301afd1c5f75090805b730dbbdccb0338b0d6ca7922410375f16dde06673ef7da086e2cf3b9ad91afe9a8e0d2ee3625795cb5e0170d
+  languageName: node
+  linkType: hard
+
 "css-tree@npm:^3.0.0":
   version: 3.1.0
   resolution: "css-tree@npm:3.1.0"
@@ -3187,6 +3245,13 @@ __metadata:
     mdn-data: "npm:2.12.2"
     source-map-js: "npm:^1.0.1"
   checksum: 10/e8c5c8e98e3aa4a620fda0b813ce57ccf99281652bf9d23e5cdfc9961c9a93a6769941f9a92e31e65d90f446f42fa83879ab0185206dc7a178d9f656d0913e14
+  languageName: node
+  linkType: hard
+
+"css-what@npm:^6.1.0":
+  version: 6.2.2
+  resolution: "css-what@npm:6.2.2"
+  checksum: 10/3c5a53be94728089bd1716f915f7f96adde5dd8bf374610eb03982266f3d860bf1ebaf108cda30509d02ef748fe33eaa59aa75911e2c49ee05a85ef1f9fb5223
   languageName: node
   linkType: hard
 
@@ -3310,6 +3375,44 @@ __metadata:
   languageName: node
   linkType: hard
 
+"dom-serializer@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "dom-serializer@npm:2.0.0"
+  dependencies:
+    domelementtype: "npm:^2.3.0"
+    domhandler: "npm:^5.0.2"
+    entities: "npm:^4.2.0"
+  checksum: 10/e3bf9027a64450bca0a72297ecdc1e3abb7a2912268a9f3f5d33a2e29c1e2c3502c6e9f860fc6625940bfe0cfb57a44953262b9e94df76872fdfb8151097eeb3
+  languageName: node
+  linkType: hard
+
+"domelementtype@npm:^2.3.0":
+  version: 2.3.0
+  resolution: "domelementtype@npm:2.3.0"
+  checksum: 10/ee837a318ff702622f383409d1f5b25dd1024b692ef64d3096ff702e26339f8e345820f29a68bcdcea8cfee3531776b3382651232fbeae95612d6f0a75efb4f6
+  languageName: node
+  linkType: hard
+
+"domhandler@npm:^5.0.2, domhandler@npm:^5.0.3":
+  version: 5.0.3
+  resolution: "domhandler@npm:5.0.3"
+  dependencies:
+    domelementtype: "npm:^2.3.0"
+  checksum: 10/809b805a50a9c6884a29f38aec0a4e1b4537f40e1c861950ed47d10b049febe6b79ab72adaeeebb3cc8fc1cd33f34e97048a72a9265103426d93efafa78d3e96
+  languageName: node
+  linkType: hard
+
+"domutils@npm:^3.0.1":
+  version: 3.2.2
+  resolution: "domutils@npm:3.2.2"
+  dependencies:
+    dom-serializer: "npm:^2.0.0"
+    domelementtype: "npm:^2.3.0"
+    domhandler: "npm:^5.0.3"
+  checksum: 10/2e08842151aa406f50fe5e6d494f4ec73c2373199fa00d1f77b56ec604e566b7f226312ae35ab8160bb7f27a27c7285d574c8044779053e499282ca9198be210
+  languageName: node
+  linkType: hard
+
 "dset@npm:^3.1.4":
   version: 3.1.4
   resolution: "dset@npm:3.1.4"
@@ -3377,7 +3480,11 @@ __metadata:
   languageName: node
   linkType: hard
 
+<<<<<<< Updated upstream
 "entities@npm:^4.4.0":
+=======
+"entities@npm:^4.2.0, entities@npm:^4.4.0":
+>>>>>>> Stashed changes
   version: 4.5.0
   resolution: "entities@npm:4.5.0"
   checksum: 10/ede2a35c9bce1aeccd055a1b445d41c75a14a2bb1cd22e242f20cf04d236cdcd7f9c859eb83f76885327bfae0c25bf03303665ee1ce3d47c5927b98b0e3e3d48
@@ -3519,6 +3626,13 @@ __metadata:
   version: 2.0.2
   resolution: "estree-walker@npm:2.0.2"
   checksum: 10/b02109c5d46bc2ed47de4990eef770f7457b1159a229f0999a09224d2b85ffeed2d7679cffcff90aeb4448e94b0168feb5265b209cdec29aad50a3d6e93d21e2
+  languageName: node
+  linkType: hard
+
+"estree-walker@npm:^0.6.1":
+  version: 0.6.1
+  resolution: "estree-walker@npm:0.6.1"
+  checksum: 10/b8da7815030c4e0b735f5f8af370af09525e052ee14e539cecabc24ad6da1782448778361417e7c438091a59e7ca9f4a0c11642f7da4f2ebf1ba7a150a590bcc
   languageName: node
   linkType: hard
 
@@ -3735,6 +3849,13 @@ __metadata:
   version: 1.4.0
   resolution: "get-east-asian-width@npm:1.4.0"
   checksum: 10/c9ae85bfc2feaf4cc71cdb236e60f1757ae82281964c206c6aa89a25f1987d326ddd8b0de9f9ccd56e37711b9fcd988f7f5137118b49b0b45e19df93c3be8f45
+  languageName: node
+  linkType: hard
+
+"github-slugger@npm:^1.2.1":
+  version: 1.5.0
+  resolution: "github-slugger@npm:1.5.0"
+  checksum: 10/c70988224578b3bdaa25df65973ffc8c24594a77a28550c3636e495e49d17aef5cdb04c04fa3f1744babef98c61eecc6a43299a13ea7f3cc33d680bf9053ffbe
   languageName: node
   linkType: hard
 
@@ -3974,6 +4095,15 @@ __metadata:
     property-information: "npm:^7.0.0"
     space-separated-tokens: "npm:^2.0.0"
   checksum: 10/9aa8135faf0307807cca4075bef4e3403ae1ce959ad4b9e6720892ba957d58ff98b2f60b5eb3ac67d88ae897dc918997299cd4249d7ac602a0066dd46442c5d4
+  languageName: node
+  linkType: hard
+
+"he@npm:1.2.0":
+  version: 1.2.0
+  resolution: "he@npm:1.2.0"
+  bin:
+    he: bin/he
+  checksum: 10/d09b2243da4e23f53336e8de3093e5c43d2c39f8d0d18817abfa32ce3e9355391b2edb4bb5edc376aea5d4b0b59d6a0482aab4c52bc02ef95751e4b818e847f1
   languageName: node
   linkType: hard
 
@@ -4254,6 +4384,7 @@ __metadata:
   languageName: node
   linkType: hard
 
+<<<<<<< Updated upstream
 "linkifyjs@npm:^4.3.2":
   version: 4.3.2
   resolution: "linkifyjs@npm:4.3.2"
@@ -4261,6 +4392,8 @@ __metadata:
   languageName: node
   linkType: hard
 
+=======
+>>>>>>> Stashed changes
 "lit-element@npm:^4.2.0":
   version: 4.2.1
   resolution: "lit-element@npm:4.2.1"
@@ -4359,9 +4492,32 @@ __metadata:
   languageName: node
   linkType: hard
 
+<<<<<<< Updated upstream
 "markdown-it@npm:^14.1.0":
   version: 14.1.1
   resolution: "markdown-it@npm:14.1.1"
+=======
+"markdown-it-github@npm:^0.5.0":
+  version: 0.5.0
+  resolution: "markdown-it-github@npm:0.5.0"
+  dependencies:
+    github-slugger: "npm:^1.2.1"
+    markdown-it-theme: "npm:^0.2.0"
+  checksum: 10/d8bd484676f515c704527c1b9b460abf43620948748f470a50bec726c5c172dd4ec211d16db095af1e414a8f6d7b1980d4436b5e8e4c9eee41b48f0ab6a8b5d7
+  languageName: node
+  linkType: hard
+
+"markdown-it-theme@npm:^0.2.0":
+  version: 0.2.0
+  resolution: "markdown-it-theme@npm:0.2.0"
+  checksum: 10/a4f1407df6e109fce56bc99d8ec0fa4c4c6725ebd46c104e0fe1ee4c46bd487a8444cf3c46651021f85423ab958e44c56bcb8baefdd60277596963a4a9f14686
+  languageName: node
+  linkType: hard
+
+"markdown-it@npm:^14.1.0":
+  version: 14.1.0
+  resolution: "markdown-it@npm:14.1.0"
+>>>>>>> Stashed changes
   dependencies:
     argparse: "npm:^2.0.1"
     entities: "npm:^4.4.0"
@@ -4371,7 +4527,11 @@ __metadata:
     uc.micro: "npm:^2.1.0"
   bin:
     markdown-it: bin/markdown-it.mjs
+<<<<<<< Updated upstream
   checksum: 10/088822c8aa9346ba4af6a205f6ee0f4baae55e3314f040dc5c28c897d57d0f979840c71872b3582a6a6e572d8c851c54e323c82f4559011dfa2e96224fc20fc2
+=======
+  checksum: 10/f34f921be178ed0607ba9e3e27c733642be445e9bb6b1dba88da7aafe8ba1bc5d2f1c3aa8f3fc33b49a902da4e4c08c2feadfafb290b8c7dda766208bb6483a9
+>>>>>>> Stashed changes
   languageName: node
   linkType: hard
 
@@ -5132,6 +5292,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"node-html-parser@npm:^7.0.1":
+  version: 7.0.1
+  resolution: "node-html-parser@npm:7.0.1"
+  dependencies:
+    css-select: "npm:^5.1.0"
+    he: "npm:1.2.0"
+  checksum: 10/726db99091551ab3620f001892d6afb4c87b505ffc8fc6b8cd7bb225701a805b85615504dd93a0d4ee095ef46d2ec4dabc9b61165d8034704b191601f5bf6936
+  languageName: node
+  linkType: hard
+
 "node-mock-http@npm:^1.0.2":
   version: 1.0.3
   resolution: "node-mock-http@npm:1.0.3"
@@ -5172,6 +5342,15 @@ __metadata:
   version: 3.0.0
   resolution: "normalize-path@npm:3.0.0"
   checksum: 10/88eeb4da891e10b1318c4b2476b6e2ecbeb5ff97d946815ffea7794c31a89017c70d7f34b3c2ebf23ef4e9fc9fb99f7dffe36da22011b5b5c6ffa34f4873ec20
+  languageName: node
+  linkType: hard
+
+"nth-check@npm:^2.0.1":
+  version: 2.1.1
+  resolution: "nth-check@npm:2.1.1"
+  dependencies:
+    boolbase: "npm:^1.0.0"
+  checksum: 10/5afc3dafcd1573b08877ca8e6148c52abd565f1d06b1eb08caf982e3fa289a82f2cae697ffb55b5021e146d60443f1590a5d6b944844e944714a5b549675bcd3
   languageName: node
   linkType: hard
 
@@ -5622,6 +5801,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"require-relative@npm:^0.8.7":
+  version: 0.8.7
+  resolution: "require-relative@npm:0.8.7"
+  checksum: 10/f1c3be06977823bba43600344d9ea6fbf8a55bdb81ec76533126849ab4024e6c31c6666f37fa4b5cfeda9c41dee89b8e19597cac02bdefaab42255c6708661ab
+  languageName: node
+  linkType: hard
+
 "resolve-from@npm:^5.0.0":
   version: 5.0.0
   resolution: "resolve-from@npm:5.0.0"
@@ -5705,6 +5891,29 @@ __metadata:
     globby: "npm:10.0.1"
     is-plain-object: "npm:^3.0.0"
   checksum: 10/706ba6bd2052b95d1037f12963ff4b50749730f18aefad10544f9574aff7c035c88c5dd9ae1f0c0408cf09862e595a0ea4d68e13c2717addaea2bda3ade0d0e0
+  languageName: node
+  linkType: hard
+
+"rollup-plugin-svelte@npm:^6.1.0":
+  version: 6.1.1
+  resolution: "rollup-plugin-svelte@npm:6.1.1"
+  dependencies:
+    require-relative: "npm:^0.8.7"
+    rollup-pluginutils: "npm:^2.8.2"
+    sourcemap-codec: "npm:^1.4.8"
+  peerDependencies:
+    rollup: ">=1.19.2"
+    svelte: "*"
+  checksum: 10/5e35f57f542998592fedd9c1ae847633eb83e9cb4c5d5dd037c22b816d959c2d234bc63c25f4c638736808524dd600cd20bafadc816ea62c6e7c7f620061232e
+  languageName: node
+  linkType: hard
+
+"rollup-pluginutils@npm:^2.8.2":
+  version: 2.8.2
+  resolution: "rollup-pluginutils@npm:2.8.2"
+  dependencies:
+    estree-walker: "npm:^0.6.1"
+  checksum: 10/f3dc20a8731523aff43e07fa50ed84857e9dd3ab81e2cfb0351d517c46820e585bfbd1530a5dddec3ac14d61d41eb9bf50b38ded987e558292790331cc5b0628
   languageName: node
   linkType: hard
 
@@ -6026,6 +6235,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"sourcemap-codec@npm:^1.4.8":
+  version: 1.4.8
+  resolution: "sourcemap-codec@npm:1.4.8"
+  checksum: 10/6fc57a151e982b5c9468362690c6d062f3a0d4d8520beb68a82f319c79e7a4d7027eeb1e396de0ecc2cd19491e1d602b2d06fd444feac9b63dd43fea4c55a857
+  languageName: node
+  linkType: hard
+
 "space-separated-tokens@npm:^2.0.0":
   version: 2.0.2
   resolution: "space-separated-tokens@npm:2.0.2"
@@ -6058,10 +6274,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+<<<<<<< Updated upstream
 "storyblok-js-client@npm:7.3.0":
   version: 7.3.0
   resolution: "storyblok-js-client@npm:7.3.0"
   checksum: 10/edeacb462d1e77564c14a7c1d85d311c8ed406932b48af9668a26b6b8f9d3b4cef86d2ca73f937650ed4105600bb6c623c8490cedcbb4c687402a136c8c03de6
+=======
+"storyblok-js-client@npm:7.2.1":
+  version: 7.2.1
+  resolution: "storyblok-js-client@npm:7.2.1"
+  checksum: 10/889318d53413c3a66b7069a72ba35e695aa17e617c8b62a1c9618a6527a500d5dfac4ba55b7ea4de113e09cee74a3b834ab2ca901f4b36b1d5a533198319edcd
+>>>>>>> Stashed changes
   languageName: node
   linkType: hard
 
@@ -6130,6 +6353,15 @@ __metadata:
   version: 2.1.1
   resolution: "strnum@npm:2.1.1"
   checksum: 10/d5fe6e4333cddc17569331048e403e876ffcf629989815f0359b0caf05dae9441b7eef3d7dd07427313ac8b3f05a8f60abc1f61efc15f97245dbc24028362bc9
+  languageName: node
+  linkType: hard
+
+"svelte-hmr@npm:^0.11.3":
+  version: 0.11.6
+  resolution: "svelte-hmr@npm:0.11.6"
+  peerDependencies:
+    svelte: ">=3.19.0"
+  checksum: 10/7ea84aa1abb43fd0f3e8a8defdf3eda47df4ff1bb73e97aa2f9b9a9cd5fcde3403783899290ffaaa6be4e6bdaedd1a194149d7dedc9001ca3b8e5efac9651168
   languageName: node
   linkType: hard
 
@@ -6548,6 +6780,19 @@ __metadata:
     "@types/unist": "npm:^3.0.0"
     vfile-message: "npm:^4.0.0"
   checksum: 10/a5a85293c9eb8787aa42e180edaef00c13199a493d6ed82fecf13ab29a68526850788e22434d77808ea6b17a74e03ff899b9b4711df5b9eee75afcddd7c2e1fb
+  languageName: node
+  linkType: hard
+
+"vite-plugin-svelte@npm:^3.0.1":
+  version: 3.0.1
+  resolution: "vite-plugin-svelte@npm:3.0.1"
+  dependencies:
+    rollup-plugin-svelte: "npm:^6.1.0"
+    svelte-hmr: "npm:^0.11.3"
+  peerDependencies:
+    svelte: ^3.0.0
+    vite: ">=0.20.8 <2.0.0"
+  checksum: 10/4dd8e3cc746b1c124df1021a6728c826637188d220ec3bd402536fc94c7e13659bcca4189c0f876f5fe78be8a5161244d90019e82d49a84c8c2261d13f70ab1d
   languageName: node
   linkType: hard
 

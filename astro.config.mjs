@@ -7,6 +7,7 @@ import path from 'path';
 import { loadEnv } from 'vite';
 import { storyblok } from '@storyblok/astro';
 import { rewriteDynamicImportsRollup } from './config/dynamicImportPlugin.js';
+import { storyblok } from '@storyblok/astro';
 
 // Get the path to the icons package
 const getAssetsFolder = (manifestEntryPoint) =>
@@ -34,14 +35,18 @@ export default defineConfig({
   output: 'server',
   adapter: vercel(),
   outDir: './docs',
-  image: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'a.storyblok.com',
+  integrations: [
+    storyblok({
+      accessToken: process.env.STORYBLOK_ACCESS_TOKEN,
+      bridge: process.env.STORYBLOK_BRIDGE === 'true',
+      apiOptions: {
+        region: 'us', // Change to 'eu' if your space is in Europe
       },
-    ],
-  },
+      components: {
+        latestUpdate: 'storyblok/LatestUpdate',
+      },
+    }),
+  ],
   i18n: {
     defaultLocale: 'en',
     locales: ['en', 'es'],

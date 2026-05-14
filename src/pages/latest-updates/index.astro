@@ -1,6 +1,10 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+<<<<<<< Updated upstream
 import { Image } from 'astro:assets';
+=======
+import { getLatestUpdates, formatDate, getOptimizedImageUrl } from '../../lib/storyblok';
+>>>>>>> Stashed changes
 import { t, type Lang } from '../../i18n/get';
 import {
   fetchUpdateStories,
@@ -17,6 +21,7 @@ const relativePath = currentPath.startsWith(baseUrl)
 const lang: Lang =
   relativePath.startsWith('es/') || relativePath.startsWith('es') ? 'es' : 'en';
 
+<<<<<<< Updated upstream
 const version = storyblokVersion(Astro);
 
 function getArticleUrl(slug: string): string {
@@ -30,6 +35,10 @@ try {
 } catch (err) {
   console.error('[Storyblok] Failed to load latest updates:', err);
 }
+=======
+// Fetch latest updates from Storyblok
+const { updates } = await getLatestUpdates(lang, 1, 50);
+>>>>>>> Stashed changes
 ---
 
 <Layout title={t(lang, 'latestUpdates.pageTitle')}>
@@ -50,6 +59,7 @@ try {
 
       <div class="card-list">
         <ul>
+<<<<<<< Updated upstream
           {
             stories.map((story) => {
               const content = story.content as {
@@ -92,6 +102,34 @@ try {
               );
             })
           }
+=======
+          {updates.map((update) => (
+            <li>
+              {update.content.thumbnailImage && (
+                <img
+                  class="card-image"
+                  src={getOptimizedImageUrl(update.content.thumbnailImage.filename, 400, 300)}
+                  alt={update.content.thumbnailImage.alt || update.content.title}
+                />
+              )}
+              <div class="card-list-content">
+                <div class="card-list-content-title">
+                  <h2>{update.content.title}</h2>
+                  <p>{formatDate(update.content.date, lang)}</p>
+                </div>
+                <p>{update.content.summary}</p>
+                <mdc-buttonlink
+                  class="read-more"
+                  size="40"
+                  href={`${baseUrl}${relativePath}/${update.slug}`}
+                  rel="noopener noreferrer"
+                >
+                  {t(lang, 'latestUpdates.article.link')}
+                </mdc-buttonlink>
+              </div>
+            </li>
+          ))}
+>>>>>>> Stashed changes
         </ul>
       </div>
     </div>

@@ -1,0 +1,52 @@
+{
+  "components": [
+    {
+      "name": "latestUpdate",
+      "display_name": "Latest Update",
+      "schema": {
+        "title": {
+          "type": "text",
+          "required": true,
+          "description": "The title of the update"
+        },
+        "subtitle": {
+          "type": "text",
+          "required": false,
+          "description": "Optional subtitle"
+        },
+        "date": {
+          "type": "text",
+          "required": true,
+          "description": "Publication date in YYYY-MM-DD format"
+        },
+        "summary": {
+          "type": "textarea",
+          "required": true,
+          "max_length": 500,
+          "description": "Brief summary for the listing page"
+        },
+        "body": {
+          "type": "richtext",
+          "required": false,
+          "description": "Full update content"
+        },
+        "thumbnailImage": {
+          "type": "asset",
+          "required": false,
+          "filetypes": ["images"],
+          "description": "Thumbnail image for card display"
+        },
+        "image": {
+          "type": "asset",
+          "required": false,
+          "filetypes": ["images"],
+          "description": "Header image for the detail page"
+        }
+      },
+      "is_root": false,
+      "is_nestable": false,
+      "real_name": "latestUpdate",
+      "component_group_uuid": null
+    }
+  ]
+}
